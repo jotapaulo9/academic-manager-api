@@ -1,2 +1,2 @@
 # academic-manager-api
-API REST em FastAPI para gerir cadeiras, avaliações e notas
+API REST para gerir cadeiras, avaliações, prazos e notas, com cálculo automático de médias e da nota necessária no exame. Desenvolvida em Python com FastAPI, como projeto pessoal para aprender Python e boas práticas de desenvolvimento backend.
